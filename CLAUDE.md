@@ -29,4 +29,7 @@ Your session is independent. No other team member can see this conversation. The
 - Do not read whole datasets, serialized models, or build output. Use targeted reads or a subagent to explore large trees, and report back conclusions only.
 - If the task is ambiguous or touches a Pending decision, stop and ask. Do not pick a default silently.
 - Before ending: post a short handoff comment on the Issue (done, not done, open questions, decisions you need from a human).
+- If the Issue you were given does not exist on GitHub, stop and say so. Do not create Issues unless asked. Put the handoff in the PR description instead.
+- Keep scratch files (PR descriptions, notes) outside the repository tree, for example in a temp directory. Never leave untracked files in the repo.
+- If your task depends on a branch that is not merged yet, say so in the PR and point the PR at that branch.
 - End AI-assisted commits with a `Co-Authored-By` trailer.

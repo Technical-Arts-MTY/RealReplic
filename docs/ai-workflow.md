@@ -17,9 +17,11 @@ Each team member runs independent Claude Code sessions. Nobody sees anyone else'
 - One task per session. Start a fresh session for a new task instead of stretching a long one.
 - For architecture or ambiguous tasks, use plan mode first and agree on the plan before editing.
 - Delegate wide exploration (for example reading the DT-HRES-S repository) to a subagent that returns conclusions, not file dumps.
+- Keep scratch files (PR descriptions, notes) outside the repository tree. Pass PR text to the PR directly instead of committing or leaving it in the repo.
+- If the task depends on a branch that is not merged yet, branch from it, say so in the PR, and point the PR at that branch. Retarget it to `main` once the dependency merges.
 
 **End**
-- Post a handoff comment on the Issue: what is done, what is not, open questions, decisions needed from a human. This is how the next session, and the next person, picks up. Do not store handoffs as repo files.
+- Post a handoff comment on the Issue: what is done, what is not, open questions, decisions needed from a human. This is how the next session, and the next person, picks up. Do not store handoffs as repo files. If the Issue does not exist on GitHub, stop and report it, do not create Issues unless asked, and put the handoff in the PR description.
 - Open a small PR that includes any doc changes the code requires.
 
 ## Evidence rules
