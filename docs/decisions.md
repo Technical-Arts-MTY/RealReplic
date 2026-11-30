@@ -29,3 +29,21 @@ DEC-01 to DEC-17 come from Document B v0.2, section 10. Their reasoning lives th
 | DEC-21 | AI is development tooling only, never a runtime dependency | Accepted | [DEC-21](decisions/DEC-21-ai-dev-tooling-only.md) |
 | DEC-22 | DT-HRES-S is read-only for AI sessions | Accepted | [DEC-22](decisions/DEC-22-dthres-read-only.md) |
 | DEC-23 | AI usage limits: wait for reset | Accepted | [DEC-23](decisions/DEC-23-usage-limits.md) |
+
+## Technology decisions
+
+No technology has been adopted yet. Record each technology decision here when it is made (TC-05), as a row below that links to its DEC record. The overall topic is tracked as DEC-16 (Technologies and frameworks, Pending decision).
+
+| Date | Component | Decision | Reason | Decided by |
+|---|---|---|---|---|
+| | | | | |
+
+### Components to decide
+
+- Client application
+- Link to the twin on the control unit
+- Local storage
+- Accounts and attribution
+- Export to the learner's repository
+- Validation of exported solutions
+- Tool to render PDFs from Markdown at milestones (see DEC-20)

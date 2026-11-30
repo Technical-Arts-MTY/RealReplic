@@ -5,14 +5,19 @@ Markdown in this repository is the single source of truth (DEC-20). PDFs are ren
 ```
 docs/
   README.md          this map
+  user-flow.md       current interaction spec: stages, interface rules, challenges
   glossary.md        canonical terms, English with Spanish equivalents
   ai-workflow.md     how AI sessions work in this project
-  decisions.md       register of all decisions (index)
+  decisions.md       register of all decisions (index) and technology choices
   decisions/         one record per decision: DEC-NN-slug.md
   baseline/          Document A and Document B in English Markdown (MVP-xx, TC-xx, DEC-01..17 originate here)
   specs/             normative specifications (English)
   workstreams/       deliberative reports and meeting notes (Spanish)
 ```
+
+## Live specs versus baseline
+
+`baseline/` is a frozen snapshot of Documents A and B at the start of M0. It is not edited to change the specification. `user-flow.md` and `specs/` are the living specifications. When they differ from the baseline, the change must be traceable to a decision in `decisions.md`.
 
 ## Language rule (DEC-19)
 

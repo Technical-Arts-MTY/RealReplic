@@ -8,6 +8,7 @@ Your session is independent. No other team member can see this conversation. The
 
 - **Task:** the GitHub Issue you were assigned. Its acceptance criteria define "done".
 - **IDs:** DEC-xx, MVP-xx and TC-xx are stable references. Look them up instead of asking for pasted text. DEC-xx are indexed in `docs/decisions.md`. MVP-xx and TC-xx are defined in `docs/baseline/`.
+- **Current interaction spec:** `docs/user-flow.md` (stages, interface rules, challenges). `docs/baseline/` is a frozen reference snapshot of Documents A and B: read it, never edit it to change the spec.
 - **Terms:** `docs/glossary.md`. Use the canonical term. Do not coin translations or synonyms.
 - **Workflow and verification:** `docs/ai-workflow.md`.
 

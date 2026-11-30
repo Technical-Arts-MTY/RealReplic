@@ -67,8 +67,14 @@ Requirements that any choice must meet:
 ```
 app/                 application source (empty until development starts)
 docs/
+  README.md          documentation map and conventions
   user-flow.md       stages, interface rules, challenges
-  decisions.md       technology decisions and their reasons
+  decisions.md       register of decisions and technology choices
+  decisions/         one record per decision (DEC-NN)
+  glossary.md        canonical terms
+  ai-workflow.md     how AI sessions work in this project
+  baseline/          Document A and Document B (reference snapshot)
+CLAUDE.md            rules for AI sessions
 CONTRIBUTING.md      branches, commits, reviews
 ```
 
