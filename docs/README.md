@@ -1,0 +1,30 @@
+# RealReplic documentation map
+
+Markdown in this repository is the single source of truth (DEC-20). PDFs are rendered from it at milestones and are never edited by hand.
+
+```
+docs/
+  README.md          this map
+  glossary.md        canonical terms, English with Spanish equivalents
+  ai-workflow.md     how AI sessions work in this project
+  decisions.md       register of all decisions (index)
+  decisions/         one record per decision: DEC-NN-slug.md
+  baseline/          Document A and Document B in English Markdown (MVP-xx, TC-xx, DEC-01..17 originate here)
+  specs/             normative specifications (English)
+  workstreams/       deliberative reports and meeting notes (Spanish)
+```
+
+## Language rule (DEC-19)
+
+| Kind | Language | Examples |
+|---|---|---|
+| Normative: consumed by code, AI sessions, or external readers | English | specs, schemas, decision records, glossary, CLAUDE.md, README files |
+| Deliberative: the team thinking | Spanish | workstream deliverables, meeting notes |
+
+Technical terms stay in English even inside Spanish documents. See `glossary.md`.
+
+## Conventions
+
+- Stable IDs: `DEC-NN` decisions, `MVP-NN` acceptance criteria, `TC-NN` technical constraints. IDs are never reused or renumbered.
+- Every normative document starts with a status line: `Status: Agreed | To investigate | Pending decision`.
+- A document that changes a decision's status must reference the PR that records it.
