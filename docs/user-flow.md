@@ -1,5 +1,7 @@
 # User flow
 
+Status: Defined in Document A. Review findings from PR #2 are still open and are not reflected here yet.
+
 ## Stages
 
 1. `STG-01` **Operation.** The twin runs with its telemetry. One system fills one screen.

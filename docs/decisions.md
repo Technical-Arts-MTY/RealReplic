@@ -29,6 +29,8 @@ DEC-01 to DEC-17 come from Document B v0.2, section 10. Their reasoning lives th
 | DEC-21 | AI is development tooling only, never a runtime dependency | Accepted | [DEC-21](decisions/DEC-21-ai-dev-tooling-only.md) |
 | DEC-22 | DT-HRES-S is read-only for AI sessions | Accepted | [DEC-22](decisions/DEC-22-dthres-read-only.md) |
 | DEC-23 | AI usage limits: wait for reset | Accepted | [DEC-23](decisions/DEC-23-usage-limits.md) |
+| DEC-24 | Workstream ownership and working cadence | Accepted | [DEC-24](decisions/DEC-24-workstream-ownership-cadence.md) |
+| DEC-25 | DOCUMENTED evidence label | Accepted | [DEC-25](decisions/DEC-25-documented-evidence-label.md) |
 
 ## Technology decisions
 

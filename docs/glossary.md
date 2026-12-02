@@ -66,7 +66,22 @@ Build flow: **Challenge** (Reto), **Composition** (Composición), **Export** (Ex
 |---|---|
 | DT-HRES-S | Digital twin of a hybrid renewable energy system. Pilot system, separate repository. |
 | AutoCorrector | Component of DT-HRES-S. Keep the name as is. |
-| N1 to N8 | Nodes of the DT-HRES-S system shown in Operation. |
+| N1 to N8 | The eight measurement nodes of the DT-HRES-S bench, shown in Operation. Listed below. |
+
+### N1 to N8
+
+`DOCUMENTED`: SRC-01 (paper draft, PDF dated 2026-10-06), Table III, page 4. Provisional until the updated paper arrives (see `sources.md`). Not verified against code or hardware.
+
+| Node | Connection | Sensor |
+|---|---|---|
+| N1 | Module to controller PV input | INA219, 0.01 Ω |
+| N2 | Controller battery port to battery | INA219, 0.01 Ω |
+| N3 | Battery terminal | INA219, 0.01 Ω |
+| N4 | Battery to main switch and bridge | ACS712 |
+| N5 | Transformer to lamp and outlet | ACS712 |
+| N6 | Controller load port to 5 V module | INA219, 0.1 Ω |
+| N7 | 5 V rail to USB port through Q9 | INA219, 0.1 Ω |
+| N8 | Reference cell in short circuit | INA219, 0.1 Ω |
 
 ## Statuses
 

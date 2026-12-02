@@ -1,6 +1,6 @@
 # AI workflow
 
-Status: Draft. Rests on DEC-21, DEC-22 and DEC-23 (Accepted).
+Status: Draft. Rests on DEC-21, DEC-22, DEC-23 and DEC-25 (Accepted).
 
 ## Why this document exists
 
@@ -28,9 +28,10 @@ Each team member runs independent Claude Code sessions. Nobody sees anyone else'
 
 Every statement about an external system must be one of:
 - `VERIFIED`: cites `path:line` and the commit hash of the inspected repository.
+- `DOCUMENTED`: found in a team document, cited as source ID from `docs/sources.md`, page or table, and date. Not checked against code or hardware (DEC-25).
 - `ASSUMPTION`: explicitly labeled, with what would confirm it.
 
-Workstream D reports must name the DT-HRES-S commit they were produced from. A report without a commit reference is incomplete.
+Workstream D reports must name the DT-HRES-S commit they were produced from. A report without a commit reference is incomplete. A `DOCUMENTED` statement is never enough to propose an integration contract (DEC-17).
 
 ## What AI sessions may and may not do
 
@@ -57,14 +58,14 @@ Each member uses a Pro plan. Limits are a five-hour session limit and a weekly l
 ## Consistency mechanisms
 
 - Shared rules are versioned: `CLAUDE.md` and `.claude/settings.json` in the repo. Personal preferences go in `CLAUDE.local.md`, which is gitignored.
-- One owner per Issue, to avoid two sessions editing the same area.
+- One owner per Issue, to avoid two sessions editing the same area. Workstream owners are recorded in DEC-24.
 - Small PRs, reviewed by a human who did not author the session.
 - Contracts (export format, component definitions) become schemas with automated validation as soon as M1 starts. A failing check is a stronger constraint than a sentence in a document.
 
 ## Review checklist for AI-assisted PRs
 
 - [ ] Does it satisfy only the referenced criterion, with no speculative generality?
-- [ ] Are claims about DT-HRES-S `VERIFIED` or labeled `ASSUMPTION`?
+- [ ] Are claims about DT-HRES-S `VERIFIED`, `DOCUMENTED` (with a source in `docs/sources.md`) or labeled `ASSUMPTION`?
 - [ ] Are canonical glossary terms used?
 - [ ] Do dependencies respect TC-01 to TC-03?
 - [ ] Did any decision change status? If so, was it a human decision recorded in `docs/decisions.md`?
