@@ -11,10 +11,11 @@ Your session is independent. No other team member can see this conversation. The
 - **Current interaction spec:** `docs/user-flow.md` (stages, interface rules, challenges). `docs/baseline/` is a frozen reference snapshot of Documents A and B: read it, never edit it to change the spec.
 - **Terms:** `docs/glossary.md`. Use the canonical term. Do not coin translations or synonyms.
 - **Workflow and verification:** `docs/ai-workflow.md`.
+- **External documents:** `docs/sources.md` lists the documents (for example the DT-HRES-S paper draft) that facts may be taken from.
 
 ## Non-negotiable rules
 
-1. **Do not invent.** Any claim about DT-HRES-S (interfaces, APIs, files, behavior) must cite `path:line` and the commit inspected, or be labeled `ASSUMPTION`. Never assume that an API or adapter exists.
+1. **Do not invent.** Any claim about DT-HRES-S (interfaces, APIs, files, behavior) must be labeled `VERIFIED` (cites `path:line` and the commit inspected), `DOCUMENTED` (cites a source in `docs/sources.md`, with page or table, and date) or `ASSUMPTION`. Never assume that an API or adapter exists.
 2. **Decisions belong to people.** Never change a decision's status (for example from Pending decision to Agreed). Propose it in a PR that touches `docs/decisions.md`.
 3. **DT-HRES-S is read-only.** Never modify, commit to, or generate files inside the DT-HRES-S repository (TC-04).
 4. **Smallest thing that satisfies the referenced criterion.** Do not build multi-domain abstractions, universal solvers, or extensibility hooks without a recorded decision. Premature generalization is a tracked project risk.
