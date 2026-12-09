@@ -16,18 +16,6 @@ Status: To investigate
 - Toda afirmación sobre una licencia externa cita el texto de la licencia o una página oficial `[F#]`. Lo que no se pudo sustentar en una fuente se plantea como pregunta (sección 7) o se marca `ASSUMPTION`.
 - Las celdas marcadas "abierto" en las tablas son preguntas, no vacíos que este documento deba llenar.
 
-## Input recibido (no son decisiones)
-
-Registrado el 2026-12-09, tal como lo relató Felix después de hablar con Braulio. Es input de Braulio; no es un acuerdo del equipo y no cambia el `Status` de este documento.
-
-| Tema | Lo que Braulio indicó (vía Felix) | Qué queda abierto |
-|---|---|---|
-| NC | NC es intencional | El porqué (solo se cita `LICENSE:18-20`). El alcance no quedó especificado: RealReplic, DT-HRES-S o ambos. Si fue intencional en DT-HRES-S lo confirma DT-HRES (pregunta 9 de la sección 7) |
-| Ruta de permiso comercial | La ruta es una posibilidad, en los términos descritos en las secciones 3.3 y 3.5 | Todo lo de 3.7: dónde se pide, quién decide, cómo se registra. Que sea posible no define una política de permisos |
-| Sección 3.6 | Pidió revisarla | Revisada y reescrita el 2026-12-09 (ver 3.6) |
-
-Pendiente por parte de Felix: hablar con Aaron antes de la reunión semanal sobre las preguntas de DT-HRES (8 a 15 de la sección 7).
-
 ## 1. Hechos de ambos repositorios
 
 | Hecho | RealReplic | DT-HRES-S (`VERIFIED`) |
@@ -43,7 +31,7 @@ Pendiente por parte de Felix: hablar con Aaron antes de la reunión semanal sobr
 | Uso de "open" | `README.md:58`: el significado de "open license" está bajo estudio en el Workstream C. `README.md:64`: "open license, no paid dependencies" | `README.md:65`: "an open tool that any community member can open, read and modify"; `CITATION.cff:2`, `CITATION.cff:4` y `CITATION.cff:27` usan "open-source" / "open source" |
 | Contexto de EPICS | | `CITATION.cff:7-8`: "Built by undergraduate and graduate students under the EPICS in IEEE 2025-2026 program" |
 
-Los datos de la tabla no se interpretan aquí. En particular, el historial del `LICENSE` y la diferencia entre "Open-Source" (`CITATION.cff:2`) y NC (`CITATION.cff:18`) se registran como hechos. Braulio indicó que NC es intencional (ver "Input recibido"); este documento no saca conclusión propia, y para DT-HRES-S la confirmación corresponde a DT-HRES (sección 7). `LICENSE:18-20` indica una razón de la licencia ("aligns with the project's mission of energy democratization for indigenous communities").
+Los datos de la tabla no se interpretan aquí. En particular, el historial del `LICENSE` y la diferencia entre "Open-Source" (`CITATION.cff:2`) y NC (`CITATION.cff:18`) se registran como hechos; si la elección de NC fue intencional es una pregunta para el equipo (sección 7), no una conclusión. `LICENSE:18-20` indica una razón de la licencia ("aligns with the project's mission of energy democratization for indigenous communities").
 
 ## 2. La ambigüedad de TC-03: lo que usamos vs. lo que publicamos
 
@@ -187,7 +175,7 @@ Solo se nombran, con lo que cada fuente dice. No se comparan ni se recomiendan.
 
 **Para el equipo de RealReplic**
 1. ¿Quién decide el licenciamiento de RealReplic? ¿Quién representa a "Technical Arts MTY" (`LICENSE:3`)?
-2. ¿Con qué razón se eligió NC, más allá de la frase de `LICENSE:18-19`? Braulio indicó que NC es intencional (ver "Input recibido"); falta el porqué y confirmar el alcance (RealReplic o ambos repositorios).
+2. ¿La elección de NC fue intencional? ¿Con qué razón, más allá de la frase de `LICENSE:18-19`?
 3. ¿Quiénes son "the lead authors" de RealReplic (`LICENSE:19`)? ¿Cómo se atendería hoy una solicitud comercial, y a dónde se envía?
 4. ¿Bajo qué licencia entran las contribuciones (DEC-08, DEC-12)? ¿Los contribuyentes conservan su copyright, y otorgarían derechos que permitan permisos comerciales?
 5. ¿TC-03 aplica a lo que usamos, a lo que publicamos, o a ambos? ¿Se aplica una definición de "open" para software, docs, datos y hardware por separado? ¿Una obra con licencia pública NC y una ruta de permisos separados cumple TC-03 bajo la lectura elegida (ver 3.6)?
