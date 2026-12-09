@@ -7,7 +7,7 @@ Status: To investigate
 - **Referencias:** TC-03, DEC-08, DEC-11, DEC-12, DEC-16 (solo se citan, no se modifican), MVP-05; Document A §14; Document B §5.5, §5.6 y §7 (`docs/baseline/`).
 - **Alcance:** exponer hechos, interpretaciones y consecuencias. Este documento no elige una licencia, no recomienda una política de permisos y no saca conclusiones legales. El equipo decide.
 - **Commits inspeccionados:** RealReplic `16754ba78544` (`origin/main`, 2026-12-08); DT-HRES-S `9374f0e22432ec91b72fb4ab80540058ab79fd21` (`main`, mismo commit que cita `docs/sources.md` SRC-02).
-- **Fuentes externas:** consultadas el 2026-12-08. Se listan en el [Anexo](#anexo-fuentes-externas) como `[F1]` a `[F11]`.
+- **Fuentes externas:** consultadas el 2026-12-08 (`[F12]` y `[F13]`, el 2026-12-09). Se listan en el [Anexo](#anexo-fuentes-externas) como `[F1]` a `[F13]`.
 
 ## Convención de evidencia
 
@@ -111,13 +111,19 @@ Un permiso solo puede abarcar derechos que el otorgante tiene (legal code, Secti
 
 Las fuentes describen ambas posibilidades `[F3][F6]`: un acuerdo separado puede levantar solo NonCommercial, o también ShareAlike o Attribution, según lo negociado. Los `LICENSE` solo dicen "separate licensing arrangements" (`LICENSE:19-20`), sin precisar. Queda abierto si el permiso mantendría Attribution y ShareAlike o sería una licencia independiente con términos negociados. Document B §5.5 (`:259-267`) prevé Contracts de Attribution y Distribution; cómo se relacionan con un permiso es pregunta abierta.
 
-### 3.6 La ruta no hace que la licencia sea OSI-open
+### 3.6 Relación de la ruta con la OSD y con Open Definition
 
-- OSD cláusula 6 (*No Discrimination Against Fields of Endeavor*) `[F1]`: la licencia no debe restringir el uso del programa en un campo de actividad específico, y su ejemplo es el uso en un negocio. La anotación `[F2]` explica que su propósito es impedir "trampas de licencia" que impidan usar software abierto comercialmente.
-- OSD cláusula 7 (*Distribution of License*) `[F1]`: los derechos deben aplicar a todos los destinatarios sin necesidad de que ejecuten una licencia adicional.
-- Por Section 7(b) del texto legal `[F5]`, un acuerdo separado es independiente de la licencia pública. La licencia pública conserva la restricción NonCommercial.
-- Open Definition `[F7]` (*Non-Conformant Licenses*): lista las licencias `by-nc-*`, incluida `by-nc-sa`, como no conformes con la cláusula 8 de OD 1.1 (*No Discrimination Against Fields of Endeavor*), porque excluyen el uso comercial.
-- La OSD define el término para **software**. Este documento no verifica si OSI ha evaluado CC BY-NC-SA ni si existen listas de OSI para obras que no son software.
+Esta sección compara el texto de la ruta con el texto de los estándares. No concluye si un repositorio o una obra "es" open source: eso lo decide cada estándar, no este documento.
+
+**Qué evalúan los estándares.** OSI aprueba *licencias* mediante su proceso de revisión, y lo hace contra la OSD `[F13]`; la OSD se define para software `[F1]`. Open Definition clasifica licencias de contenido y datos `[F7]`.
+
+**Dos piezas distintas:**
+- **La licencia pública (CC BY-NC-SA 4.0).** Incluye NonCommercial (`LICENSE:16`). La OSD cláusula 6 (*No Discrimination Against Fields of Endeavor*) dice que la licencia no debe restringir el uso en un campo de actividad, con el negocio como ejemplo `[F1]`; la anotación explica que busca impedir "trampas de licencia" que bloqueen el uso comercial `[F2]`. Open Definition lista las licencias `by-nc-*`, incluida `by-nc-sa`, como no conformes con la cláusula 8 de OD 1.1, porque excluyen el uso comercial `[F7]`.
+- **El acuerdo separado (la ruta).** Por Section 7(b) del texto legal `[F5]` es independiente de la licencia pública, así que la licencia pública conserva su restricción NC aunque exista la ruta. La OSD cláusula 7 (*Distribution of License*) pide que los derechos apliquen a todos los destinatarios sin necesidad de una licencia adicional `[F1]`; la ruta, tal como la describen los `LICENSE`, funciona al revés: quien quiere derechos comerciales necesita un acuerdo adicional.
+
+**Lo que el texto de los estándares no resuelve.** Si una obra con licencia pública NC más acuerdos comerciales separados cuenta como "open" depende de qué estándar y de qué lectura de TC-03 se adopte (sección 4). En las interpretaciones 3 y 5, NC es admisible para lo propio por definición; en las interpretaciones 1, 2 (software) y 4, el criterio se aplica a la licencia pública. Queda como pregunta en la sección 7 (pregunta 5).
+
+**Lo verificado sobre OSI y CC.** El FAQ de OSI `[F12]` trata la dedicación CC0: CC la presentó para aprobación en 2012 y la retiró sin que el comité llegara a consenso. No menciona CC BY-NC-SA. La página de licencias aprobadas `[F13]` que pude leer no muestra ninguna entrada de Creative Commons, pero esa copia no parece completa, así que no se usa para afirmar que CC BY-NC-SA no está aprobada. **No verificado:** si OSI ha evaluado alguna vez una licencia CC con NonCommercial, y si OSI o Open Definition opinan sobre obras que combinan una licencia pública NC con acuerdos comerciales.
 
 ### 3.7 Lo que hoy no está definido
 
@@ -184,7 +190,7 @@ Solo se nombran, con lo que cada fuente dice. No se comparan ni se recomiendan.
 2. ¿Con qué razón se eligió NC, más allá de la frase de `LICENSE:18-19`? Braulio indicó que NC es intencional (ver "Input recibido"); falta el porqué y confirmar el alcance (RealReplic o ambos repositorios).
 3. ¿Quiénes son "the lead authors" de RealReplic (`LICENSE:19`)? ¿Cómo se atendería hoy una solicitud comercial, y a dónde se envía?
 4. ¿Bajo qué licencia entran las contribuciones (DEC-08, DEC-12)? ¿Los contribuyentes conservan su copyright, y otorgarían derechos que permitan permisos comerciales?
-5. ¿TC-03 aplica a lo que usamos, a lo que publicamos, o a ambos? ¿Se aplica una definición de "open" para software, docs, datos y hardware por separado?
+5. ¿TC-03 aplica a lo que usamos, a lo que publicamos, o a ambos? ¿Se aplica una definición de "open" para software, docs, datos y hardware por separado? ¿Una obra con licencia pública NC y una ruta de permisos separados cumple TC-03 bajo la lectura elegida (ver 3.6)?
 6. De las cinco interpretaciones, ¿cuáles quiere el equipo explorar con más profundidad?
 7. ¿Debe crearse `CITATION.cff` en RealReplic o quitarse la mención en `LICENSE:22`? (Solo se pregunta; este documento no edita el `LICENSE`.)
 
@@ -204,7 +210,7 @@ Este documento no es asesoría legal. Las citas de licencias y de políticas de 
 
 ## Anexo: fuentes externas
 
-Todas las páginas se abrieron y leyeron el 2026-12-08. Las páginas de GNU y EPICS devolvieron HTTP 403 con el cliente por defecto y se leyeron con encabezados de navegador.
+Todas las páginas se abrieron y leyeron el 2026-12-08, salvo `F12` y `F13` (2026-12-09). Las páginas de GNU y EPICS devolvieron HTTP 403 con el cliente por defecto y se leyeron con encabezados de navegador.
 
 | ID | Fuente | Qué se tomó |
 |---|---|---|
@@ -219,3 +225,5 @@ Todas las páginas se abrieron y leyeron el 2026-12-08. Las páginas de GNU y EP
 | `F9` | GNU, lista de licencias: https://www.gnu.org/licenses/license-list.html | Entradas CC NonCommercial y CC BY-SA |
 | `F10` | PolyForm, why adopt: https://polyformproject.org/why-adopt-polyform | Noncommercial, licencias comerciales |
 | `F11` | EPICS in IEEE, convocatoria de octubre 2026: https://epics.ieee.org/october-2026-epics-in-ieee-call-for-proposals/ | *Terms and Conditions*: IP agreements; lista de proyectos pasados |
+| `F12` | OSI, FAQ: https://opensource.org/faq | Pregunta sobre CC0 (presentada a OSI en 2012, sin consenso); sin mención de CC BY-NC-SA |
+| `F13` | OSI, proceso de revisión y lista de licencias aprobadas: https://opensource.org/licenses/review-process y https://opensource.org/licenses | OSI aprueba licencias contra la OSD; la copia de la lista que se leyó no parece completa |
