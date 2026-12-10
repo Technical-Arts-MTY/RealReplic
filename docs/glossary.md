@@ -70,7 +70,7 @@ Build flow: **Challenge** (Reto), **Composition** (Composición), **Export** (Ex
 
 ### N1 to N8
 
-`DOCUMENTED`: SRC-01 (paper draft, PDF dated 2026-10-06), Table III, page 4. Provisional until the updated paper arrives (see `sources.md`). Not verified against code or hardware.
+`DOCUMENTED`: SRC-03 (paper v7, received 2026-12-10), Table II, page 4; same content as SRC-01 (paper draft, PDF dated 2026-10-06), Table III, page 4 (see `sources.md`). Not verified against code or hardware.
 
 | Node | Connection | Sensor |
 |---|---|---|
