@@ -107,7 +107,7 @@ Observatory division. Add yourself in your first pull request. Role: for example
 |---|---|---|---|
 | | [@not-enough-tokens](https://github.com/not-enough-tokens) | | Division lead, Workstream D owner |
 | Felix | [@F3lix83](https://github.com/F3lix83) | UANL (FIME) | Workstream C owner |
-| | | | |
+| Cristóbal |[@relative-string](https://github.com/relative-string) | ITESM (Data Science) | Simulation Architecture, Worksteam B owner |
 | | | | |
 | | | | |
 | | | | |
