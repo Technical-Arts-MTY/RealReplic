@@ -1,7 +1,7 @@
 <h1 align="center">RealReplic</h1>
 
 <p align="center">
-<img src="docs/assets/readme-hero.jpg" alt="Illustration of a renewable energy bench connected to its digital twin in the Observatory" width="720">
+<img src="docs/assets/readme-hero.jpg" alt="Illustration of a renewable energy bench connected to its digital twin in the Observatory" width="800">
 </p>
 
 <p align="center">
