@@ -70,10 +70,10 @@ Work is organized in four workstreams, each with one owner (DEC-24). Aaron provi
 
 | Workstream | Topic | Owner |
 |---|---|---|
-| A | Product and Community | Humberto |
-| B | Simulation Architecture | Cris |
-| C | Lifecycle | Felix |
-| D | DT-HRES-S Feasibility | Braulio |
+| A | Product and Community | Humberto G. |
+| B | Simulation Architecture | Cristóbal de S. |
+| C | Lifecycle | Felix M. |
+| D | DT-HRES-S Feasibility | Braulio M. |
 
 Tasks are GitHub Issues and are done in short rounds. Deliberative reports are written in Spanish under [`docs/workstreams/`](docs/workstreams/).
 
