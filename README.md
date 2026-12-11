@@ -1,6 +1,10 @@
 <h1 align="center">RealReplic</h1>
 
 <p align="center">
+<img src="docs/assets/readme-hero.jpg" alt="Illustration of a renewable energy bench connected to its digital twin in the Observatory" width="720">
+</p>
+
+<p align="center">
 A platform where people, from early stages of education to higher education,<br>
 can create and watch functional systems, physical, digital, or imaginary,<br>
 following a simple engine that everyone can use.
