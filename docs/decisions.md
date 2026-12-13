@@ -31,6 +31,7 @@ DEC-01 to DEC-17 come from Document B v0.2, section 10. Their reasoning lives th
 | DEC-23 | AI usage limits: wait for reset | Accepted | [DEC-23](decisions/DEC-23-usage-limits.md) |
 | DEC-24 | Workstream ownership and working cadence | Accepted | [DEC-24](decisions/DEC-24-workstream-ownership-cadence.md) |
 | DEC-25 | DOCUMENTED evidence label | Accepted | [DEC-25](decisions/DEC-25-documented-evidence-label.md) |
+| DEC-26 | Authorship of the RealReplic code | Accepted | [DEC-26](decisions/DEC-26-code-authorship.md) |
 
 ## Technology decisions
 
