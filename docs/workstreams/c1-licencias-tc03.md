@@ -26,7 +26,9 @@ Lo que Aaron indicó, relatado por Felix (2026-12-13). No cambia el `Status` de 
 - **Relación con HRES.** RealReplic nace como el software que el sistema físico HRES necesitaba: es un proyecto hijo de HRES.
 - **Tec.** La licencia y la patente del gemelo físico HRES son para el Tec; se estima de 1 a 2 años para distribuir. Los acuerdos de licencia adicionales los maneja el Tec, y aplican a HRES y por extensión a RealReplic.
 
-Queda abierto cómo se refleja en los archivos que los acuerdos adicionales del Tec alcancen a RealReplic: hoy `LICENSE:3` nombra como titular a "Technical Arts MTY" y no menciona al Tec.
+- **Technical Arts MTY.** Según Felix, es un capítulo estudiantil del Tec y por lo tanto pertenece al Tec. No se verificó con una fuente institucional.
+
+Queda abierto cómo se refleja esto en los archivos: `LICENSE:3` nombra como titular a "Technical Arts MTY" y no menciona al Tec.
 
 ## 1. Hechos de ambos repositorios
 
@@ -77,7 +79,7 @@ Los dos repositorios terminan igual: "Commercial actors must contact the lead au
 
 ### 3.2 Quién podría otorgar el permiso
 
-- **RealReplic:** el titular es "Technical Arts MTY" (`LICENSE:3`). Qué tipo de entidad es y quién la representa no consta en el repositorio (`ASSUMPTION`: lo confirmaría el equipo).
+- **RealReplic:** el titular es "Technical Arts MTY" (`LICENSE:3`). Qué tipo de entidad es y quién la representa no consta en el repositorio. Según Felix es un capítulo estudiantil del Tec (ver "Input recibido"); quién puede firmar un permiso sigue sin estar definido.
 - **DT-HRES-S:** el titular es "DT-HRES-S Team" con cuatro instituciones (`LICENSE:3-4`, `VERIFIED`). `CITATION.cff:10-15` lista autores (una persona con afiliación y correo, y "DT-HRES-S Student Team"), pero no los llama "lead authors".
 - **"The lead authors" no está definido** en ninguno de los dos repositorios. Este documento no propone nombres.
 - La licencia define "Licensor" como la persona o entidad que otorga los derechos (legal code, Section 1(j) `[F5]`). Quién es el Licensor de cada repositorio depende de quién tenga los derechos, y eso no consta en los archivos (sección 7).
@@ -189,7 +191,7 @@ Solo se nombran, con lo que cada fuente dice. No se comparan ni se recomiendan.
 El input recibido acota el trabajo: lo que el equipo debe definir es la licencia, atribución, contribución y citado del repositorio de RealReplic (preguntas 1 a 7). Las preguntas 8 a 15 son sobre DT-HRES-S y no bloquean esa definición.
 
 **Para el equipo de RealReplic**
-1. ¿Quién decide el licenciamiento de RealReplic? ¿Quién representa a "Technical Arts MTY" (`LICENSE:3`)?
+1. ¿Quién decide el licenciamiento de RealReplic? ¿Quién representa a "Technical Arts MTY" (`LICENSE:3`), capítulo estudiantil del Tec según Felix?
 2. ¿La elección de NC fue intencional? ¿Con qué razón, más allá de la frase de `LICENSE:18-19`?
 3. ¿Quiénes son "the lead authors" de RealReplic (`LICENSE:19`)? ¿Cómo se atendería hoy una solicitud comercial, y a dónde se envía?
 4. ¿Bajo qué licencia entran las contribuciones (DEC-08, DEC-12)? ¿Los contribuyentes conservan su copyright, y otorgarían derechos que permitan permisos comerciales?
