@@ -16,6 +16,18 @@ Status: To investigate
 - Toda afirmación sobre una licencia externa cita el texto de la licencia o una página oficial `[F#]`. Lo que no se pudo sustentar en una fuente se plantea como pregunta (sección 7) o se marca `ASSUMPTION`.
 - Las celdas marcadas "abierto" en las tablas son preguntas, no vacíos que este documento deba llenar.
 
+## Input recibido (no son decisiones registradas)
+
+Lo que Aaron indicó, relatado por Felix (2026-12-13). No cambia el `Status` de este documento ni el estado de ningún DEC.
+
+- **Autonomía.** El equipo de RealReplic puede establecer como equipo semi-independiente sus acuerdos de licencia, atribución, contribución y citado. Felix queda a cargo.
+- **Alcance.** Esos acuerdos son los del repositorio de RealReplic. La autoría del proyecto HRES completo la lleva el equipo de documentación. Rasikh es hoy el encargado del proyecto, y eso va a cambiar.
+- **Licencia actual.** Se mantiene la que ya está en el repositorio, sabiendo que no es open source en sentido estricto (ver 3.6).
+- **Relación con HRES.** RealReplic nace como el software que el sistema físico HRES necesitaba: es un proyecto hijo de HRES.
+- **Tec.** La licencia y la patente del gemelo físico HRES son para el Tec; se estima de 1 a 2 años para distribuir. Los acuerdos de licencia adicionales los maneja el Tec, y aplican a HRES y por extensión a RealReplic.
+
+Queda abierto cómo se refleja en los archivos que los acuerdos adicionales del Tec alcancen a RealReplic: hoy `LICENSE:3` nombra como titular a "Technical Arts MTY" y no menciona al Tec.
+
 ## 1. Hechos de ambos repositorios
 
 | Hecho | RealReplic | DT-HRES-S (`VERIFIED`) |
@@ -118,6 +130,7 @@ Esta sección compara el texto de la ruta con el texto de los estándares. No co
 - A dónde se envía una solicitud (no hay correo, formulario ni proceso en ninguno de los dos repositorios).
 - Quién decide, y si en cada repositorio decide la misma persona o institución.
 - Cómo se registra un permiso concedido (¿en el repositorio, en `docs/decisions/`, fuera de él?).
+- Según el input recibido, los acuerdos adicionales los manejará el Tec; no está definido el proceso ni qué aplica mientras tanto.
 - Cómo se relaciona con DEC-11 (Contracts y condiciones de distribución, "Agreed as principle") y con los Contracts de Distribution de Document B §5.5.
 - Qué ocurre con las contribuciones de la comunidad (DEC-08) frente a un permiso comercial (sección 3.4).
 
@@ -172,6 +185,8 @@ Solo se nombran, con lo que cada fuente dice. No se comparan ni se recomiendan.
 - **Dual licensing.** Ofrecer el mismo material bajo dos conjuntos de términos. El CC FAQ la describe (ver 3.3) `[F3]`, y PolyForm menciona ofrecer una licencia comercial aparte a quien la necesite `[F10]`. **Relación con la sección 3:** dual licensing es una versión formalizada de la ruta que ya existe en ambos `LICENSE` (contactar a los autores para acuerdos separados): lo que hoy es una frase sin proceso se convertiría en una oferta con términos publicados. Las preguntas de la sección 3.7 (quién decide, dónde se pide, cómo se registra) se aplicarían igual.
 
 ## 7. Preguntas para el equipo y para DT-HRES
+
+El input recibido acota el trabajo: lo que el equipo debe definir es la licencia, atribución, contribución y citado del repositorio de RealReplic (preguntas 1 a 7). Las preguntas 8 a 15 son sobre DT-HRES-S y no bloquean esa definición.
 
 **Para el equipo de RealReplic**
 1. ¿Quién decide el licenciamiento de RealReplic? ¿Quién representa a "Technical Arts MTY" (`LICENSE:3`)?
