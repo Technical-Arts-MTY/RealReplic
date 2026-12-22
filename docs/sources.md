@@ -9,7 +9,7 @@ Register of documents that are not in this repository but are cited by it. A sta
 | `SRC-01` | DT-HRES-S: An Open Digital Twin of a Hybrid Renewable Energy System (paper draft, `DT-HRES-S_paper_draft.pdf`, 10 pages) | PDF dated 2026-10-06 | Superseded by `SRC-03` (received 2026-12-10). Kept so that earlier citations stay traceable. | Project Lead. The PDF is not stored in this repository. |
 | `SRC-02` | Notebook `notebooks/20_raspberry_deployment.ipynb` in DT-HRES-S | Commit `9374f0e22432ec91b72fb4ab80540058ab79fd21` (main as inspected on 2026-12-02) | Verifiable in the DT-HRES-S repository, so statements about it are `VERIFIED`, not `DOCUMENTED`. Listed here because the DT-HRES team presented it on 2026-12-02 as where the Raspberry Pi code is accessible (opened through Google Colab). | DT-HRES-S repository |
 | `SRC-03` | DT-HRES-S: An Open Digital Twin of a Hybrid Renewable Energy System as an Offline Educational Instrument (paper, `DT-HRES-S_paper_v7_6p.pdf`, 6 pages) | Version 7. PDF created 2026-12-10; the page footer reads "Preliminary draft, September 2026". Received 2026-12-10. | Current: the DT-HRES team confirmed on 2026-12-22 that v7 is the current version and that the footer is to be ignored (see `SRC-04`). | Braulio (Workstream D owner). The PDF is not stored in this repository. |
-| `SRC-04` | Answers from the DT-HRES team to the D1 questions, recorded as [a comment on Issue #13](https://github.com/Technical-Arts-MTY/RealReplic/issues/13#issuecomment-7971777599) | 2026-12-22 | Personal communication, relayed by Braulio Medina. Not checked against code or hardware. | GitHub Issue #13 |
+| `SRC-04` | Answers from the DT-HRES team to the D1 questions, recorded as comments on Issue #13 ([first](https://github.com/Technical-Arts-MTY/RealReplic/issues/13#issuecomment-7971777599), [second](https://github.com/Technical-Arts-MTY/RealReplic/issues/13#issuecomment-7972042848)) | 2026-12-22 | Personal communication, relayed by Braulio Medina. Not checked against code or hardware. | GitHub Issue #13 |
 
 ## What is taken from each source
 
@@ -47,6 +47,7 @@ See `workstreams/dthres-inventory.md` §6 for how each item compares with the DT
 - The bench is being assembled; it is expected to be ready by mid-January 2027. DT-HRES team, 2026-12-22.
 - The deployed random forest has 100 trees. DT-HRES team, 2026-12-22.
 - CC BY-NC-SA 4.0 was suggested by the project advisor; meanwhile RealReplic can work separately. Aaron (DT-HRES team), 2026-12-22.
+- The physical bench will be present at the I²MTC 2027 demonstration. DT-HRES team, 2026-12-22.
 
 ## How to add a source
 
