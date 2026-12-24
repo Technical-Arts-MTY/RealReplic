@@ -113,8 +113,6 @@ Observatory division. Add yourself in your first pull request. Role: for example
 | Felix M. | [@F3lix83](https://github.com/F3lix83) | UANL (Software Engineering) | Workstream C owner |
 | Cristóbal de S. | [@relative-string](https://github.com/relative-string) | ITESM (Data Science Engineering) | Simulation Architecture, Workstream B owner |
 | Jorge Humberto G. | [@JHUMBERTTO](https://github.com/JHUMBERTTO) | ITESM (Data Science Engineering) | Workstream A owner |
-| | | | |
-| | | | |
 
 ## License
 
