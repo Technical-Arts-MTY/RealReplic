@@ -4,7 +4,7 @@ Status: To investigate
 
 - **Workstream:** D (DT-HRES-S Feasibility)
 - **Issues:** #3 (inventario inicial), #13 (D1: actualización con el notebook 20 y el paper)
-- **Referencias:** Document B §6.2 a §6.5 (`docs/baseline/`), DEC-13, DEC-17 (Pending validation, solo se cita), DEC-22, DEC-25, TC-04; `docs/sources.md` (SRC-01, SRC-02, SRC-03).
+- **Referencias:** Document B §6.2 a §6.5 (`docs/baseline/`), DEC-13, DEC-17 (Pending validation, solo se cita), DEC-22, DEC-25, TC-04; `docs/sources.md` (SRC-01 a SRC-04).
 - **Alcance:** inventario con evidencia. Este documento no propone ni describe un integration contract.
 
 ## Convención de evidencia
@@ -30,9 +30,9 @@ Reglas de lectura:
 | Commit | `9374f0e22432ec91b72fb4ab80540058ab79fd21` |
 | Fecha del commit | 2026-10-02T10:15:47-06:00 |
 | Mensaje | `tuning: nested leave-one-city-out NN search with physical feature ablation (#1)` |
-| Fecha de inspección | 2026-11-30; revisado de nuevo el 2026-12-10 |
+| Fecha de inspección | 2026-11-30; revisado de nuevo el 2026-12-10 y el 2026-12-22 (solo `git ls-remote`) |
 
-El 2026-11-30 y otra vez el 2026-12-10, `git ls-remote` devolvió ese mismo hash para `HEAD` y `refs/heads/main`. `main` no cambió entre las dos inspecciones, así que todas las citas `VERIFIED` de este documento valen para ese commit. El 2026-12-10 se hizo un clon nuevo, de solo lectura, fuera del árbol de RealReplic. Después de leerlo, `git status` en el clon estaba limpio. No se escribió nada en DT-HRES-S (TC-04, DEC-22).
+El 2026-11-30, el 2026-12-10 y el 2026-12-22, `git ls-remote` devolvió ese mismo hash para `HEAD` y `refs/heads/main`. `main` no cambió entre las dos inspecciones, así que todas las citas `VERIFIED` de este documento valen para ese commit. El 2026-12-10 se hizo un clon nuevo, de solo lectura, fuera del árbol de RealReplic. Después de leerlo, `git status` en el clon estaba limpio. No se escribió nada en DT-HRES-S (TC-04, DEC-22).
 
 Archivos versionados en el commit: 52 (`git ls-tree -r`).
 
@@ -176,9 +176,9 @@ Afirmaciones de SRC-03 (paper v7, recibido el 2026-12-10, ver `docs/sources.md`)
 |---|---|---|
 | Los nodos de medición son N1 a N8. | SRC-03, Tabla II, p. 4 | No aparecen como texto (ver Pregunta abierta 6). Definidos en `docs/glossary.md`; no se repiten aquí. |
 | ESP32-A lee los INA219 y el sensor DS18B20. ESP32-B lee los ACS712 y el termistor del disipador. Los dos publican JSON a 1 Hz a un broker MQTT en la Raspberry Pi 5, en una red Wi-Fi que crea la Pi, sin internet. Los mensajes llevan la hora de un reloj DS3231, se guardan en el SSD y se leen por la misma interfaz de fuente de datos que los archivos TMY. | SRC-03, p. 4, §III-D.1; Fig. 3 ("Read: MQTT, ≤ 1 Hz") | No encontrado en código. No hay suscriptor MQTT, firmware ESP32 ni esquema JSON de mensajes. El único `DataSource` implementado es `TMYFileSource` (§3). |
-| El banco no se ha armado. Sigue una cotización de proveedor de julio de 2026. | SRC-03, p. 1 (Abstract); p. 3, §III-B | No hay código de dispositivo que lo contradiga. Sin fecha de armado. |
+| El banco no se ha armado. Sigue una cotización de proveedor de julio de 2026. | SRC-03, p. 1 (Abstract); p. 3, §III-B | No hay código de dispositivo que lo contradiga. Actualización: el banco se está armando y se espera listo a mediados de enero de 2027 (`DOCUMENTED`: SRC-04, 2026-12-22). |
 | El modelo seleccionado es el random forest, con R² medio de 0.994 y R² de 0.986 en la peor ciudad. | SRC-03, p. 1 (Abstract); Tabla III, p. 5 | Coincide con lo `VERIFIED` en §5.2 y `docs/model_selection.md:146`. |
-| Se despliegan 100 árboles (se probaron 50 y 200). El bundle desplegado pesa 8.7 MB. | SRC-03, p. 3, §III-A; p. 5, §IV-A; nota de la Tabla III | El notebook 20 entrena con `n_estimators=200` (`notebooks/20_raspberry_deployment.ipynb:125`). `docs/model_selection.md:170` también cita 100 árboles, tomado del paper. Ver Pregunta abierta 2. |
+| Se despliegan 100 árboles (se probaron 50 y 200). El bundle desplegado pesa 8.7 MB. | SRC-03, p. 3, §III-A; p. 5, §IV-A; nota de la Tabla III | El notebook 20 entrena con `n_estimators=200` (`notebooks/20_raspberry_deployment.ipynb:125`). `docs/model_selection.md:170` también cita 100 árboles, tomado del paper. El equipo DT-HRES confirmó 100 árboles (`DOCUMENTED`: SRC-04, 2026-12-22): el código del notebook 20 no refleja el modelo desplegado. |
 | Lo implementado es el digital shadow v0.2.0 (etapa HRES 4). Quedan pendientes el armado físico, la puesta en marcha y la validación experimental. | SRC-03, p. 5, §V | `CITATION.cff:16` declara la versión `0.2.0`. `git ls-remote` no muestra un tag `v0.2.0`. |
 | Colab solo se usa para entrenar y reentrenar. Los bundles nuevos viajan a la Pi por USB. | SRC-03, p. 4, §III-E | Coincide con la celda de setup y el export del notebook 20 (§5.1, §5.2). |
 | El código se publica bajo CC BY-NC-SA 4.0. | SRC-03, p. 1, §II-A | VERIFIED: `LICENSE:1`. |
@@ -187,11 +187,13 @@ Afirmaciones de SRC-03 (paper v7, recibido el 2026-12-10, ver `docs/sources.md`)
 
 Las preguntas del Issue #13 al equipo DT-HRES se registran como comentarios en ese Issue, con quién respondió y cuándo. Hasta tener respuesta, siguen abiertas aquí.
 
+Estado al 2026-12-22, acordado con Braulio: las preguntas 1, 2 (ubicación del `.joblib`) y 3 son contexto y no bloquean D1. El equipo DT-HRES confirmó que el banco físico estará presente en la demostración de I²MTC 2027 (`DOCUMENTED`: SRC-04). Si DEC-15 elige telemetría real en vivo, las preguntas 1 (programa del dispositivo) y 3 (esquema de mensajes) pasan a ser requisitos: sin la primera el banco no produce telemetría, y sin la segunda RealReplic no puede leerla. DEC-15 solo se cita.
+
 1. **Programa en el dispositivo.** El README y el paper describen lectura de sensores, inferencia e interfaz en la Raspberry Pi (`README.md:89-90`, `README.md:168`; SRC-03 p. 4, §III-D). En el commit solo está el notebook 20, que es una vista previa en Colab (§5). No hay suscriptor MQTT, controlador `gpiozero` ni programa que cargue el modelo. `ASSUMPTION`: ese código vive fuera del repositorio o todavía no existe. Lo confirmaría el equipo DT-HRES (pregunta de #13).
-2. **Modelo desplegado.** El random forest es el seleccionado (§5.2, SRC-03 p. 1). Siguen sin confirmar dos cosas: dónde se guarda el `.joblib` desplegado, que no está versionado (pregunta de #13), y cuántos árboles tiene. El notebook 20 entrena 200 (`notebooks/20_raspberry_deployment.ipynb:125`), y SRC-03 (p. 3, p. 5) y `docs/model_selection.md:170` dicen 100. `src/tuning.py` tiene además una fase `final` que elige la configuración a desplegar (`src/tuning.py:401-414`).
+2. **Modelo desplegado.** El random forest es el seleccionado (§5.2, SRC-03 p. 1) y tiene 100 árboles (`DOCUMENTED`: SRC-04, 2026-12-22; SRC-03 p. 3, p. 5). El notebook 20 entrena 200 (`notebooks/20_raspberry_deployment.ipynb:125`), así que su código no coincide con el modelo desplegado. Sigue sin respuesta dónde se guarda el `.joblib` desplegado, que no está versionado (pregunta de #13). `src/tuning.py` tiene además una fase `final` que elige la configuración a desplegar (`src/tuning.py:401-414`).
 3. **Origen de la telemetry en operación y esquema de mensajes.** SRC-03 dice que los nodos publican JSON por MQTT (p. 4, §III-D.1), pero no da el esquema. En el código, `TelemetryLogger` y `AutoCorrector` solo se usan en notebooks y smoke tests, y `PiranometerSource` no está implementado (`src/sensors.py:226-229`). Falta el esquema JSON de los mensajes (pregunta de #13).
-4. **Licencia.** DT-HRES-S usa CC BY-NC-SA 4.0 (`LICENSE:1`; SRC-03 p. 1). Falta saber quién decide sobre la licencia de DT-HRES-S (pregunta de #13; alimenta C1). Este inventario no evalúa la relación con TC-03.
+4. **Licencia.** DT-HRES-S usa CC BY-NC-SA 4.0 (`LICENSE:1`; SRC-03 p. 1). Según Aaron (equipo DT-HRES), esa licencia la sugirió el asesor del proyecto, y mientras tanto RealReplic puede trabajar de forma separada (`DOCUMENTED`: SRC-04, 2026-12-22). No se dijo quién toma la decisión final. Este inventario no evalúa la relación con TC-03; eso es C1.
 5. **`README.md` frente a `README_actual.md`.** Hay dos README y no se determinó cuál es el vigente.
 6. **N1 a N8 en el código.** Los nodos ya están definidos en `docs/glossary.md` a partir del paper. En el commit, esos identificadores no aparecen como texto en `src/`, `notebooks/`, `docs/` ni en los README (`git grep -w` de `N1` a `N8` solo coincide con imágenes PNG binarias). Lo pendiente es solo cómo se nombrarán en el código del dispositivo cuando exista.
 7. **Forma de referenciar DT-HRES-S.** Sigue abierto si se usa una versión fijada (submódulo) o una copia local de solo lectura (DEC-22). Este inventario usó una copia local en el commit indicado. La fijación de la línea base del MVP es el Issue #25 (D5).
-8. **Versión vigente del paper y fecha de armado del banco.** SRC-03 es la versión más reciente que tiene el equipo de RealReplic. Su pie de página dice "Preliminary draft, September 2026", aunque el archivo se creó el 2026-12-10. Falta confirmar con el equipo DT-HRES que v7 es la vigente y si hay fecha para armar el banco (pregunta de #13).
+8. **Resuelta el 2026-12-22.** El equipo DT-HRES confirmó que el paper v7 (SRC-03) es la versión vigente; el pie de página se ignora. El banco se está armando y se espera listo a mediados de enero de 2027 (`DOCUMENTED`: SRC-04). Se mantiene aquí para trazabilidad.
